@@ -3,7 +3,7 @@
 This is the wiki that goes over the config options and default values for the Villager Info plugin.
 
 ## Information Toggles
-### These toggles control whether or not these messages will be sent to the player
+**These toggles control whether or not these messages will be sent to the player**
 | Toggle | Default | Appearance |
 |--------|---------|------|
 |profession| true| ![profession-message-example](https://user-images.githubusercontent.com/45906780/183569691-d75c7b27-d32a-463e-9ec1-6c7d7e41478d.png)|
