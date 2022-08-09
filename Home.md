@@ -22,12 +22,15 @@ This is the wiki that goes over the config options and default values for the Vi
 |sound-toggle| true|
 
 **Sound**
+
  Sound must be from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
 | Option | Default |
 |--------|---------|
 |sound |BLOCK_AMETHYST_BLOCK_BREAK|
 
-**Length of time __In Seconds__ to highlight the villager's workstation (if enabled)**
+**Time**
+
+Length of time __In Seconds__ to highlight the villager's workstation (if enabled)
 | Option | Default |
 |--------|---------|
 |highlight-time| 10|
