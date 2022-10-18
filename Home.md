@@ -6,6 +6,7 @@ This is the wiki that goes over the config options and default values for the Vi
 **These toggles control whether or not these messages will be sent to the player**
 | Toggle | Default | Appearance |
 |--------|---------|------|
+|baby-age| true| <PLACEHOLDER FOR IMAGE>|
 |profession| true| ![profession-message-example](https://user-images.githubusercontent.com/45906780/183569691-d75c7b27-d32a-463e-9ec1-6c7d7e41478d.png)|
 |job-site | true|![poi-location-message-example](https://user-images.githubusercontent.com/45906780/183569795-1e91cff0-ba6c-417c-b59f-525218fe2195.png)|
 |last-worked | true|![time-since-worked-message-example](https://user-images.githubusercontent.com/45906780/183569811-2ab2c800-f4b3-4b06-b671-41abe45a8e6b.png)|
